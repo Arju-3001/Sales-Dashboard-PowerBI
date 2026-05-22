@@ -1,0 +1,1 @@
+Designed an interactive Sales Dashboard using Power BI for revenue, profit, and KPI analysis. Performed data transformation using Power Query, created DAX calculations, and delivered actionable business insights through effective data visualization.
